@@ -10,7 +10,7 @@ export const site = {
 };
 
 export const contact = {
-  email: "hello@khawman.almanab.com",
+  email: "khawman@almanab.com",
   phone: "+234 901 996 7427",
   whatsapp: "https://wa.me/2349019967427",
 };

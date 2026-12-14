@@ -21,12 +21,20 @@ export function useReveal(routeKey) {
       },
       { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
     );
+    const observeReveals = () => {
+      document
+        .querySelectorAll(".reveal:not(.is-visible)")
+        .forEach((el) => observer.observe(el));
+    };
+    const mutations = new MutationObserver(observeReveals);
 
     root.classList.add("reveal-ready");
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    observeReveals();
+    mutations.observe(document.body, { childList: true, subtree: true });
 
     return () => {
       observer.disconnect();
+      mutations.disconnect();
       root.classList.remove("reveal-ready");
     };
   }, [routeKey]);
