@@ -1,12 +1,13 @@
 // Single source of truth for company details used across the site.
 
+import { defaultSiteUrl } from "./site-url";
+
 export const site = {
   name: "Khawman",
   division: "Khawman Technologies",
   tagline: "Software engineering for clients worldwide",
-  // Set VITE_SITE_URL (e.g. https://example.com) at build time to emit
-  // canonical and Open Graph URLs. Left empty, those tags are omitted.
-  url: (import.meta.env.VITE_SITE_URL ?? "").replace(/\/$/, ""),
+  // Override VITE_SITE_URL when moving the canonical domain.
+  url: (import.meta.env.VITE_SITE_URL || defaultSiteUrl).replace(/\/$/, ""),
 };
 
 export const contact = {

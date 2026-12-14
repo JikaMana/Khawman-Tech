@@ -9,8 +9,8 @@ export default function Services() {
   return (
     <>
       <SEO
-        title="Services | Khawman Technologies"
-        description="Websites, web applications, e-commerce, mobile apps, UI/UX design and ongoing support from Khawman Technologies."
+        title="Web Development Services in Nigeria | Khawman Technologies"
+        description="Website design, custom web apps, e-commerce, mobile app development and UI/UX design for Nigerian businesses and teams worldwide."
         path="/services"
       />
       <PageHeader

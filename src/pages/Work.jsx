@@ -7,8 +7,8 @@ export default function Work() {
   return (
     <>
       <SEO
-        title="Work | Khawman Technologies"
-        description="Selected websites, platforms and mobile apps built by Khawman Technologies."
+        title="Web & Mobile App Portfolio | Khawman Technologies"
+        description="Explore websites, e-commerce stores, web platforms and mobile apps built by Khawman Technologies for businesses and organisations."
         path="/work"
       />
       <PageHeader eyebrow="Work" title="Selected projects.">

@@ -21,8 +21,8 @@ export default function ContactPage() {
   return (
     <>
       <SEO
-        title="Contact | Khawman Technologies"
-        description="Start a conversation with Khawman Technologies about your web or mobile project."
+        title="Contact a Web Development Agency in Nigeria | Khawman"
+        description="Talk to Khawman Technologies about website design, web application development, e-commerce or a mobile app project."
         path="/contact"
       />
       <Contact />

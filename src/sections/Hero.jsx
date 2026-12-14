@@ -18,8 +18,9 @@ export function Hero() {
             className="reveal text-muted mt-7 max-w-lg text-lg leading-relaxed sm:text-xl"
             style={{ "--d": "80ms" }}
           >
-            We design, build and maintain websites, platforms and mobile apps
-            for clients around the world, and we stay with them after launch.
+            Khawman is a web development and software agency in Nigeria. We
+            build websites, platforms and mobile apps for clients here and
+            around the world, and stay with them after launch.
           </p>
           <div
             className="reveal mt-10 flex flex-wrap items-center gap-x-8 gap-y-5"

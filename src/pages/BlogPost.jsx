@@ -95,6 +95,7 @@ export default function BlogPost() {
         description={post.excerpt}
         path={`/blog/${post.slug}`}
         schema={schema}
+        type="article"
       />
 
       <div

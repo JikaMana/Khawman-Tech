@@ -17,9 +17,6 @@ npm run preview    # serve the production build
 npm run lint
 ```
 
-Set `VITE_SITE_URL` (for example `https://your-domain.com`) at build time to emit
-canonical and Open Graph URLs. Without it, those tags are omitted.
-
 ## Structure
 
 ```
@@ -41,11 +38,11 @@ Edit copy in `src/data/content.js` and contact details in `src/config/site.js`.
 
 ## Brand
 
-| Token    | Value     | Use                                         |
-| -------- | --------- | ------------------------------------------- |
-| `brand`  | `#174C3C` | Signature green: logo, highlights, actions  |
-| `paper`  | `#FFFFFF` | Main background                             |
-| `ink`    | `#111111` | Text and dark surfaces                      |
+| Token   | Value     | Use                                        |
+| ------- | --------- | ------------------------------------------ |
+| `brand` | `#174C3C` | Signature green: logo, highlights, actions |
+| `paper` | `#FFFFFF` | Main background                            |
+| `ink`   | `#111111` | Text and dark surfaces                     |
 
 Type: **Source Serif 4** (display) and **Hanken Grotesk** (text), loaded from Google Fonts in `index.html`.
 

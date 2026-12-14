@@ -1,6 +1,6 @@
 import { SEO } from "@/components/SEO";
 import { CtaBand } from "@/components/CtaBand";
-import { site } from "@/config/site";
+import { contact, site } from "@/config/site";
 import { services } from "@/data/content";
 import { Hero } from "@/sections/Hero";
 import { Statement } from "@/sections/Statement";
@@ -14,9 +14,11 @@ const schema = {
   name: site.division,
   parentOrganization: { "@type": "Organization", name: site.name },
   description:
-    "Software engineering company building web platforms and mobile applications for clients worldwide.",
-  areaServed: "Worldwide",
+    "Nigeria-based web development and software engineering agency building websites, web applications and mobile apps for clients in Nigeria and worldwide.",
+  areaServed: [{ "@type": "Country", name: "Nigeria" }, "Worldwide"],
   serviceType: services.map((service) => service.title),
+  telephone: contact.phone,
+  email: contact.email,
   ...(site.url && {
     url: site.url,
     logo: `${site.url}/brand/khawman-mark.png`,
@@ -27,8 +29,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title={`${site.division} | ${site.tagline}`}
-        description="Khawman Technologies designs, builds and maintains web platforms and mobile applications for clients worldwide. Remote-first software engineering."
+        title="Web Development Agency in Nigeria | Khawman Technologies"
+        description="Nigeria-based web development agency building business websites, custom web applications, e-commerce platforms and mobile apps for teams in Nigeria and worldwide."
         schema={schema}
       />
       <Hero />
