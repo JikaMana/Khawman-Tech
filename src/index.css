@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+/*
+ * Khawman design tokens.
+ * Core palette: forest green #174C3C, white #FFFFFF, black #111111.
+ * Green is reserved for brand moments and interactive states.
+ */
+@theme {
+  --font-display:
+    "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans:
+    "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
+
+  --color-brand: #174c3c;
+  /* Pressed/hover shade of the brand green (same hue, lower lightness). */
+  --color-brand-deep: #0f3328;
+  --color-ink: #111111;
+  --color-paper: #ffffff;
+  --color-muted: #555555;
+  --color-mist: #f2f5f3;
+  --color-line: rgb(17 17 17 / 0.14);
+  --color-line-inverse: rgb(255 255 255 / 0.22);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  ::selection {
+    @apply bg-brand text-paper;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-paper);
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[80rem];
+    padding-inline: clamp(1.25rem, 4vw, 3rem);
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold tracking-[0.16em] uppercase;
+  }
+
+  .display {
+    @apply font-display font-medium;
+    letter-spacing: -0.012em;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 px-7 text-[0.9375rem] font-semibold transition-colors duration-200;
+  }
+  .btn-primary {
+    @apply bg-brand text-paper hover:bg-brand-deep;
+  }
+  .btn-inverse {
+    @apply bg-paper text-brand hover:bg-white/90;
+  }
+
+  .link-underline {
+    @apply underline decoration-current/30 underline-offset-[6px] transition-colors duration-200 hover:decoration-current;
+  }
+
+  /* Scroll reveal: only hides content once JS has confirmed it can show it. */
+  .reveal-ready .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-ready .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-ready .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+}
+
+/* Motion and engineering-detail utilities */
+.reveal-ready .reveal {
+  transition-delay: var(--d, 0ms);
+}
+
+.blueprint {
+  background-image:
+    linear-gradient(rgb(23 76 60 / 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(23 76 60 / 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  animation: marquee 45s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes wf-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes bar-grow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+.wf {
+  animation: wf-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.wf .bar {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: bar-grow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.progress-run {
+  transform-origin: left;
+  animation: progress var(--dur, 4800ms) linear both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .wf,
+  .wf .bar,
+  .progress-run {
+    animation: none;
+  }
+}

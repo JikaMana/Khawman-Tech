@@ -1,0 +1,81 @@
+import { Link } from "react-router-dom";
+import { Logo } from "@/components/Logo";
+import { contact, navigation, site } from "@/config/site";
+import { services } from "@/data/content";
+
+const heading = "eyebrow text-paper/60";
+const linkClass = "text-paper/90 transition-colors hover:text-paper";
+
+export function Footer() {
+  return (
+    <footer className="on-dark bg-ink text-paper">
+      <div className="wrap py-16 sm:py-20">
+        <div className="grid gap-12 md:grid-cols-12">
+          <div className="md:col-span-4">
+            <Logo tone="white" className="h-12 w-auto" />
+            <p className="text-paper/70 mt-6 max-w-xs text-[0.9375rem]">
+              {site.division} is the technology division of {site.name}.
+              Remote-first, working with clients worldwide.
+            </p>
+          </div>
+
+          <nav aria-label="Footer" className="md:col-span-2 md:col-start-6">
+            <p className={heading}>Company</p>
+            <ul className="mt-5 space-y-3">
+              {navigation
+                .filter((i) => i.to !== "/services")
+                .map((item) => (
+                  <li key={item.to}>
+                    <Link to={item.to} className={linkClass}>
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+            </ul>
+          </nav>
+
+          <div className="md:col-span-3">
+            <p className={heading}>Services</p>
+            <ul className="mt-5 space-y-3">
+              {services.map((s) => (
+                <li key={s.slug}>
+                  <Link to={`/services#${s.slug}`} className={linkClass}>
+                    {s.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="md:col-span-3 md:col-start-10 md:row-start-2 lg:col-span-3 lg:col-start-auto lg:row-start-auto">
+            <p className={heading}>Get in touch</p>
+            <ul className="mt-5 space-y-3">
+              <li>
+                <a
+                  href={`mailto:${contact.email}`}
+                  className={`${linkClass} break-all`}
+                >
+                  {contact.email}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={contact.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  WhatsApp {contact.phone}
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="border-line-inverse text-paper/60 mt-16 border-t pt-6 text-sm">
+          © {new Date().getFullYear()} {site.name}. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  );
+}
