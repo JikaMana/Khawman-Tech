@@ -158,7 +158,7 @@ export default function BlogPost() {
 
         <article
           ref={articleRef}
-          className="max-w-[44rem] lg:order-1 lg:col-span-8"
+          className="max-w-176 lg:order-1 lg:col-span-8"
         >
           {post.body.map((block, i) => {
             if (block.t === "h2")

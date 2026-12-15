@@ -51,7 +51,8 @@ The logo is a symbol only. Use `khawman-mark.svg` on light backgrounds,
 
 ## Routing
 
-Pages: `/`, `/about`, `/services`, `/work`, `/blog`, `/blog/:slug`, `/contact`.
+Pages: `/`, `/about`, `/services`, `/work`, `/blog`, `/blog/:slug`, `/contact`,
+`/careers`, `/terms-and-conditions`, `/privacy-policy`, `/cookies-policy`.
 Services are linked by section (`/services#mobile-apps`). The old `/project-cases` and
 `/about-us` routes redirect to `/work` and `/about`. `netlify.toml` provides the SPA fallback.
 

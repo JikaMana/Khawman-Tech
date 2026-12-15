@@ -31,6 +31,11 @@ export function Footer() {
                     </Link>
                   </li>
                 ))}
+              <li>
+                <Link to="/careers" className={linkClass}>
+                  Careers
+                </Link>
+              </li>
             </ul>
           </nav>
 
@@ -73,7 +78,30 @@ export function Footer() {
         </div>
 
         <div className="border-line-inverse text-paper/60 mt-16 border-t pt-6 text-sm">
-          © {new Date().getFullYear()} {site.name}. All rights reserved.
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              © {new Date().getFullYear()} {site.name}. All rights reserved.
+            </p>
+            <nav aria-label="Legal">
+              <ul className="flex flex-wrap gap-x-6 gap-y-2">
+                <li>
+                  <Link to="/terms-and-conditions" className={linkClass}>
+                    Terms and Conditions
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/privacy-policy" className={linkClass}>
+                    Privacy policy
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/cookies-policy" className={linkClass}>
+                    Cookies policy
+                  </Link>
+                </li>
+              </ul>
+            </nav>
+          </div>
         </div>
       </div>
     </footer>

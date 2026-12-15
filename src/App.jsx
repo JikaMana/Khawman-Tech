@@ -7,6 +7,8 @@ import Work from "@/pages/Work";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
 import ContactPage from "@/pages/ContactPage";
+import Careers from "@/pages/Careers";
+import LegalPage from "@/pages/LegalPage";
 
 export default function App() {
   return (
@@ -20,6 +22,24 @@ export default function App() {
           <Route path="blog" element={<Blog />} />
           <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="careers" element={<Careers />} />
+          <Route
+            path="terms-and-conditions"
+            element={
+              <LegalPage
+                title="Terms and Conditions"
+                path="/terms-and-conditions"
+              />
+            }
+          />
+          <Route
+            path="privacy-policy"
+            element={<LegalPage title="Privacy policy" path="/privacy-policy" />}
+          />
+          <Route
+            path="cookies-policy"
+            element={<LegalPage title="Cookies policy" path="/cookies-policy" />}
+          />
           {/* Route from the previous site */}
           <Route
             path="project-cases"

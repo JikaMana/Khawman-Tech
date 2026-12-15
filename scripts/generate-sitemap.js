@@ -34,6 +34,10 @@ const paths = [
   "/blog",
   ...posts.map((post) => `/blog/${post.slug}`),
   "/contact",
+  "/careers",
+  "/terms-and-conditions",
+  "/privacy-policy",
+  "/cookies-policy",
 ];
 const entries = paths
   .map(
