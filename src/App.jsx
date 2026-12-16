@@ -4,6 +4,7 @@ import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Services from "@/pages/Services";
 import Work from "@/pages/Work";
+import WorkCaseStudy from "@/pages/WorkCaseStudy";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
 import ContactPage from "@/pages/ContactPage";
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="about" element={<About />} />
           <Route path="services" element={<Services />} />
           <Route path="work" element={<Work />} />
+          <Route path="work/:slug" element={<WorkCaseStudy />} />
           <Route path="blog" element={<Blog />} />
           <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="contact" element={<ContactPage />} />

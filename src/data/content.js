@@ -160,40 +160,136 @@ export const technologies = [
 
 export const work = [
   {
+    slug: "recyclo",
     title: "Recyclo",
     kind: "Mobile app",
     text: "A cross-platform app for recycling and waste management, built with React Native and Expo.",
     img: recycloAppImage,
+    caseStudy: {
+      overview:
+        "Recyclo is a mobile product for recycling and waste management. The project focused on making the service available through a consistent experience across mobile devices.",
+      challenge:
+        "Recycling and waste-management services need an accessible digital touchpoint that people can use while on the move.",
+      approach:
+        "We built a cross-platform application with React Native and Expo, giving the product a shared foundation for iOS and Android.",
+      outcome:
+        "The result is a dedicated mobile app foundation for recycling and waste-management workflows, designed to work across both major mobile platforms.",
+      capabilities: [
+        "Cross-platform mobile application",
+        "Recycling and waste-management workflows",
+        "React Native and Expo",
+      ],
+    },
   },
   {
+    slug: "arkcave",
     title: "ArkCave",
     kind: "E-commerce",
     text: "A full-stack multi-tenant e-commerce platform serving customers, vendors, and administrators through separate purpose-built interfaces. Responsible for the vendor dashboard — inventory management, order fulfillment, wallet and withdrawal flows, and an analytics suite",
     img: arkcaveImage,
+    caseStudy: {
+      overview:
+        "ArkCave is a multi-tenant e-commerce platform with separate interfaces for customers, vendors, and administrators. My contribution focused on the vendor dashboard and its day-to-day operations.",
+      challenge:
+        "Vendors need to manage products, orders, and payouts in one place, while administrators and customers need interfaces suited to their own roles.",
+      approach:
+        "We built the vendor workspace around inventory management, order fulfillment, wallet and withdrawal flows, and an analytics suite, as part of the wider multi-tenant platform.",
+      outcome:
+        "Vendors have a dedicated operational dashboard within a commerce platform designed around distinct customer, vendor, and administrator experiences.",
+      capabilities: [
+        "Multi-tenant e-commerce platform",
+        "Vendor inventory and order management",
+        "Wallet, withdrawals, and analytics",
+      ],
+    },
   },
   {
+    slug: "asva-drive",
     title: "ASVA-DRIVE",
     kind: "Web app",
     text: "A cloud storage platform built for students to upload, organize, and securely share files. Focused on a clean, responsive interface with lazy-loaded file previews, folder organization, and bookmarking, so users can manage large file libraries without friction across devices.",
     img: asvaImage,
+    caseStudy: {
+      overview:
+        "ASVA-DRIVE is a cloud storage platform for students to upload, organize, and share their files. Its interface is designed to keep large file libraries manageable across devices.",
+      challenge:
+        "Students need to find and work with files in sizeable libraries without a cluttered interface or slow-loading previews.",
+      approach:
+        "We focused on a responsive interface with folder organization, bookmarking, and lazy-loaded file previews to make browsing and managing files more straightforward.",
+      outcome:
+        "Students can organize and share files through a responsive cloud-storage experience with practical tools for navigating larger libraries.",
+      capabilities: [
+        "Cloud file uploads and sharing",
+        "Folder organization and bookmarking",
+        "Responsive interface with lazy-loaded previews",
+      ],
+    },
   },
   {
+    slug: "examentor",
     title: "Examentor",
     kind: "Web app",
-    text: "A online assessement platform serving students, parents to monitor their wards progress and preparation for JAMB and WAEC examinations.",
+    text: "An online assessment platform helping students prepare for JAMB and WAEC examinations, while giving parents visibility into their wards' progress.",
     img: examentorImage,
+    caseStudy: {
+      overview:
+        "Examentor is an online assessment platform for students preparing for JAMB and WAEC examinations, with progress visibility for parents.",
+      challenge:
+        "Exam preparation involves both practice for students and a way for parents to follow their wards' progress over time.",
+      approach:
+        "We created an assessment platform that supports student exam preparation and makes progress available for parents to monitor.",
+      outcome:
+        "Students and parents have a shared platform for assessment and visibility into preparation for JAMB and WAEC.",
+      capabilities: [
+        "Online assessments",
+        "JAMB and WAEC preparation",
+        "Progress monitoring for parents",
+      ],
+    },
   },
   {
+    slug: "bilma-scent",
     title: "Bilma Scent",
     kind: "E-commerce",
     text: "An online perfume store with a product catalogue, cart and payment integration.",
     img: bilmaScentsImage,
+    caseStudy: {
+      overview:
+        "Bilma Scent is an online perfume store built to let customers browse a product catalogue and complete purchases online.",
+      challenge:
+        "The business needed a straightforward way to present its perfume range and support customers through checkout.",
+      approach:
+        "We brought the catalogue, shopping cart, and payment integration together in an online storefront.",
+      outcome:
+        "Customers can browse products and place orders through one connected e-commerce experience.",
+      capabilities: [
+        "Online perfume catalogue",
+        "Shopping cart",
+        "Payment integration",
+      ],
+    },
   },
   {
+    slug: "triple-r-recycling",
     title: "Triple R Recycling",
     kind: "Website",
     text: "Corporate website for an Abuja social enterprise focused on PET bottle collection and community empowerment.",
     img: tripleRRecyclingImage,
+    caseStudy: {
+      overview:
+        "Triple R Recycling is an Abuja social enterprise working in PET bottle collection and community empowerment. We built a corporate website to introduce its work online.",
+      challenge:
+        "The organisation needed a clear public-facing presence that communicates both its recycling work and its community focus.",
+      approach:
+        "We created a corporate website centered on the organisation and its focus on PET bottle collection and community empowerment.",
+      outcome:
+        "Triple R Recycling has a dedicated online presence to explain its work and introduce the organisation to visitors.",
+      capabilities: [
+        "Corporate website",
+        "PET bottle collection",
+        "Community empowerment",
+      ],
+    },
   },
 ];
 

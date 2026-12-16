@@ -29,13 +29,11 @@ function Card({ project, index }) {
         <h3 className="display group-hover:text-brand text-2xl transition-colors duration-200 sm:text-3xl">
           {project.title}
         </h3>
-        {project.href && (
-          <ArrowUpRight
-            size={24}
-            aria-hidden="true"
-            className="text-brand mt-1 shrink-0 transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1"
-          />
-        )}
+        <ArrowUpRight
+          size={24}
+          aria-hidden="true"
+          className="text-brand mt-1 shrink-0 transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1"
+        />
       </div>
       <p className="text-muted mt-3 max-w-md">{project.text}</p>
     </>
@@ -43,21 +41,15 @@ function Card({ project, index }) {
   const cls = "reveal group block";
   const style = { "--d": `${(index % 3) * 80}ms` };
 
-  return project.href ? (
-    <a
-      href={project.href}
-      target="_blank"
-      rel="noopener noreferrer"
+  return (
+    <Link
+      to={`/work/${project.slug}`}
       className={cls}
       style={style}
-      aria-label={`${project.title}, ${project.kind} (opens in a new tab)`}
+      aria-label={`Read the ${project.title} case study`}
     >
       {inner}
-    </a>
-  ) : (
-    <div className={cls} style={style}>
-      {inner}
-    </div>
+    </Link>
   );
 }
 
